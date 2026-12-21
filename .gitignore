@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Modelo publico de configuracao
+!.env.example
+
+# Local Supabase Studio snippets
+/supabase/snippets/
